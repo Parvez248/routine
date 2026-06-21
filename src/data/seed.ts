@@ -1,0 +1,117 @@
+import type { Teacher, Course, MyClass, Room } from '@/lib/types';
+
+export const DEMO_TEACHER: Teacher = {
+  id: 't1',
+  name: 'Md. Firoz Ahmed-2',
+  email: 'firoz@hub.edu',
+  role: 'Teacher Dashboard',
+  department: 'ICE Department',
+};
+
+export const DEMO_CLASSES: MyClass[] = [
+  {
+    id: 'c1',
+    courseCode: 'PHY1221',
+    courseName: 'Electricity and Magnetism',
+    type: 'Theory',
+    day: 'Sunday',
+    startTime: '10:05 AM',
+    endTime: '11:05 AM',
+    room: '403',
+    program: 'BSc',
+    semester: '2nd Semester',
+    sectionLabel: '2nd Sem (BSC)',
+  },
+  {
+    id: 'c2',
+    courseCode: 'ICE1212',
+    courseName: 'Electronics-II Lab',
+    type: 'Lab',
+    day: 'Sunday',
+    startTime: '1:05 PM',
+    endTime: '2:05 PM',
+    room: '233',
+    program: 'BSc',
+    semester: '2nd Semester',
+    sectionLabel: '2nd Sem (BSC)',
+  },
+  {
+    id: 'c3',
+    courseCode: 'PHY1221',
+    courseName: 'Electricity and Magnetism',
+    type: 'Theory',
+    day: 'Thursday',
+    startTime: '10:05 AM',
+    endTime: '11:05 AM',
+    room: '403',
+    program: 'BSc',
+    semester: '2nd Semester',
+    sectionLabel: '2nd Sem (BSC)',
+  },
+  {
+    id: 'c4',
+    courseCode: 'ICE1211',
+    courseName: 'Electronics-II',
+    type: 'Theory',
+    day: 'Friday',
+    startTime: '9:00 AM',
+    endTime: '10:00 AM',
+    room: '403',
+    program: 'BSc',
+    semester: '2nd Semester',
+    sectionLabel: '2nd Sem (BSC)',
+  },
+];
+
+export const COURSE_CATALOG: Course[] = [
+  { code: 'ICE1211', name: 'Electronics-II', type: 'Theory' },
+  { code: 'ICE1212', name: 'Electronics-II Lab', type: 'Lab' },
+  { code: 'PHY1221', name: 'Electricity and Magnetism', type: 'Theory' },
+  { code: 'ICE301', name: 'Digital Signal Processing', type: 'Theory' },
+  { code: 'CSE113', name: 'Introduction to Computer Programming', type: 'Theory' },
+  { code: 'CSE112', name: 'Computer Programming Lab', type: 'Lab' },
+  { code: 'CSE117', name: 'Discrete Mathematics', type: 'Theory' },
+  { code: 'CSE121', name: 'Data Structures', type: 'Theory' },
+  { code: 'CSE122', name: 'Data Structures Lab', type: 'Lab' },
+  { code: 'CSE213', name: 'Algorithms', type: 'Theory' },
+  { code: 'CSE214', name: 'Algorithms Lab', type: 'Lab' },
+  { code: 'CSE221', name: 'Database Management Systems', type: 'Theory' },
+  { code: 'CSE223', name: 'Operating Systems', type: 'Theory' },
+  { code: 'CSE311', name: 'Computer Networks', type: 'Theory' },
+  { code: 'CSE321', name: 'Software Engineering', type: 'Theory' },
+  { code: 'CSE411', name: 'Artificial Intelligence', type: 'Theory' },
+  { code: 'CSE421', name: 'Machine Learning', type: 'Theory' },
+  { code: 'MAT115', name: 'Calculus', type: 'Theory' },
+  { code: 'MAT125', name: 'Linear Algebra', type: 'Theory' },
+  { code: 'ENG111', name: 'English Communication', type: 'Theory' },
+  { code: 'PHY111', name: 'Physics', type: 'Theory' },
+];
+
+export const ROOMS: Room[] = [
+  { id: '101', name: '101' },
+  { id: '102', name: '102' },
+  { id: '109', name: '109' },
+  { id: '111', name: '111' },
+  { id: '116', name: '116' },
+  { id: '130', name: '130' },
+  { id: '131', name: '131' },
+  { id: '136', name: '136' },
+  { id: '137', name: '137' },
+  { id: '228', name: '228' },
+  { id: '233', name: '233' },
+  { id: '249', name: '249' },
+  { id: '403', name: '403' },
+];
+
+export const PROGRAMS = ['BSc'];
+export const SEMESTERS = [
+  '1st Semester',
+  '2nd Semester',
+  '3rd Semester',
+  '4th Semester',
+  '5th Semester',
+  '6th Semester',
+  '7th Semester',
+  '8th Semester',
+];
+export const DAYS_OF_WEEK = ['Saturday', 'Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'];

@@ -1,26 +1,89 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-poppins);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+:root {
+  --brand: #16C47F;
+  --brand-gradient: linear-gradient(100deg, #15B97B, #23C3B6, #36B4E6);
+  --theory-gradient: linear-gradient(135deg, #10B981, #14B8A6);
+  --theory-tint: #E9FBF3;
+  --lab-gradient: linear-gradient(135deg, #F59E0B, #F97316);
+  --lab-tint: #FEF4E2;
+  --stat-today: linear-gradient(135deg, #EC4899, #F472B6);
+  --stat-week: linear-gradient(135deg, #3B82F6, #22D3EE);
+  --stat-courses: linear-gradient(135deg, #10B981, #34D399);
+  --bg: #F6F8FA;
+  --surface: #FFFFFF;
+  --text: #0F172A;
+  --muted: #64748B;
+  --border: #E2E8F0;
+  --ring: #16C47F;
+}
+
+.dark {
+  --bg: #0B1220;
+  --surface: #131C2E;
+  --text: #E2E8F0;
+  --muted: #94A3B8;
+  --border: #1E293B;
+  --theory-tint: #0D2A1F;
+  --lab-tint: #2A1A06;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans, system-ui, sans-serif);
+  min-height: 100dvh;
+  transition: background-color 0.2s ease, color 0.2s ease;
 }
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Focus styles */
+:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 3px;
+}
+
+/* Toast animation */
+@keyframes slide-up {
+  from { transform: translateY(100%); opacity: 0; }
+  to   { transform: translateY(0);    opacity: 1; }
+}
+@keyframes fade-out {
+  from { opacity: 1; }
+  to   { opacity: 0; }
+}
+.toast-enter { animation: slide-up 0.3s ease forwards; }
+.toast-exit  { animation: fade-out 0.3s ease forwards; }
